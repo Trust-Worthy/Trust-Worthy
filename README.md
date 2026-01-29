@@ -15,7 +15,7 @@
 
 > **Systems are only as strong as the trust they uphold.**
 
-I build privacy-preserving, security-conscious software. Your data shouldn't be training someone else's model. Your network shouldn't be locked in someone else's platform. Code is power—but trust is the protocol.
+I build privacy-preserving security-conscious software. Your data shouldn't be training someone else's model. Your network shouldn't be locked in someone else's platform. Code is power, but trust is the protocol.
 
 <p align="center">
   <img title="Python" alt="Python" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
