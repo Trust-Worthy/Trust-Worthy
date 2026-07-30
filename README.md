@@ -33,41 +33,6 @@ I build privacy-preserving security-conscious software. Your data shouldn't be t
   <img title="SQLite" alt="SQLite" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg"/>
 </p>
 
-## Arsenal
-```text
-[Low-Level & Sec]    C • Rust • x86 Asm • IDA Pro • GDB • OpenSSL • Wireshark
-[AI & Data Science]  Python • Transformers • Ollama • OpenCV • Weaviate • ArcGIS
-[App Development]    Swift • Dart • Java • JavaScript • Flask • Docker
-[Core Tools]         Bash • Git • Xcode • Jupyter • Linux
-```
-
-## Expertise
-```bash
-root@Trust-Worthy:~# tree -L 2 skills/
-.
-├── Security_Engineering
-│   ├── Malware Analysis
-│   ├── Vulnerability Research
-│   └── Network Crypto
-├── Privacy_AI
-│   ├── Local LLMs (Ollama)
-│   ├── Semantic Search
-│   └── Ethical & Private AI
-├── App_Dev
-│   ├── iOS (Swift)
-│   ├── Flutter
-│   └── Open Source
-└── Intelligence
-    ├── OSINT
-    ├── GIS / Geospatial
-    └── Technical Writing
-```
----
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Trust-Worthy&theme=tokyonight" />
- 
-</p>
-
 ---
 ## Mission Statement
 ```text
